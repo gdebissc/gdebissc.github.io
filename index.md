@@ -9,7 +9,7 @@ I am a biochemist and molecular biologist trained in basic research and moving t
 
 My research focuses on virus - host interactions, and in particular how RNA and RNA-binding proteins respond to viral infections. During my PhD, I characterized a RNA unwinding enzyme critical for viral RNA trafficking. I optimized methods to study RNA folding and uncovering protein-induced unfolding. As a postdoctoral researcher, I performed a broader, systematic mapping of RNA and RNA-binding protein cellular landscape. This work revealed viral strategies that counteract the host immune response. My expertise spans in vitro biochemical assays, omics approaches including RNA deep sequencing, and advanced imaging in cellular models.
 
-I now work at ANRS | Emerging Infectious Diseases, the French agency for research on HIV, viral hepatitis, STIs, tuberculosis and emerging infectious diseases. I contribute to supporting clinical research and epidemic preparedness and response. This includes following outbreaks and the state of research.
+I now work at ANRS \| Emerging Infectious Diseases, the French agency for research on HIV, viral hepatitis, STIs, tuberculosis and emerging infectious diseases. I contribute to supporting clinical research and epidemic preparedness and response. This includes following outbreaks and the state of research.
 
 I have mentored students at different training levels and taught biochemistry, molecular biology and virology at various university levels.
 
