@@ -3,6 +3,8 @@ layout: default
 title: Research Portfolio
 ---
 
+Biochemist 1 RNA biologist \| Virus-host interactions | Epidemic response @ANRS-MIE
+
 ## Research interests
 
 I am a biochemist and molecular biologist trained in basic research and moving toward the interface between basic science, clinical research and epidemic response.
