@@ -3,7 +3,7 @@ layout: default
 title: Research Portfolio
 ---
 
-Biochemist 1 RNA biologist \| Virus-host interactions | Epidemic response @ANRS-MIE
+<center>*Biochemist | RNA biologist \| Virus-host interactions \| Epidemic response @ANRS-MIE*</center>
 
 ## Research interests
 
