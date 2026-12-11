@@ -5,13 +5,15 @@ title: Research Portfolio
 
 ## Research interests
 
-I am a biochemist and molecular biologist passionate about RNA. My research explores how RNA and their cognate proteins, RNA-binding proteins, respond to cellular perturbations such as viral infections.
+I am a biochemist and molecular biologist trained in basic research and moving toward the interface between basic science, clinical research and epidemic response.
 
-During my PhD, I characterized a RNA unwinding enzyme critical for viral RNA trafficking, optimizing methods to study RNA folding and uncovering protein-induced unfolding. As a postdoctoral researcher, I performed a broader, systematic mapping of RNA and RNA-binding protein cellular landscape to uncover both viral strategies that bolster replication and cellular adaptation to stress. My expertise in the RNA field spans in vitro biochemical assays, RNA deep and/or direct sequencing, and advanced imaging in cellular models.
+My research focuses on virus - host interactions, and in particular how RNA and RNA-binding proteins respond to viral infections. During my PhD, I characterized a RNA unwinding enzyme critical for viral RNA trafficking. I optimized methods to study RNA folding and uncovering protein-induced unfolding. As a postdoctoral researcher, I performed a broader, systematic mapping of RNA and RNA-binding protein cellular landscape. This work revealed viral strategies that counteract the host immune response. My expertise spans in vitro biochemical assays, omics approaches including RNA deep sequencing, and advanced imaging in cellular models.
 
-I have mentored students at different training levels and taught biochemistry and molecular biology to undergraduate students.
+I now work at ANRS | Emerging Infectious Diseases, the French agency for research on HIV, viral hepatitis, STIs, tuberculosis and emerging infectious diseases. I contribute to supporting clinical research and epidemic preparedness and response. This includes following outbreaks and the state of research.
 
-I am always open to discussions and collaborations on RNA biology. Feel free to connect and reach out!
+I have mentored students at different training levels and taught biochemistry, molecular biology and virology at various university levels.
+
+I am always open to discuss science on RNA biology. Feel free to connect and reach out!
 
 
 ## Publications
