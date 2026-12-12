@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Research Portfolio
+title: About
 ---
 
 <p class="tagline">Biochemist | RNA biologist | Virus–host interactions | Epidemic response @ANRS MIE</p>
