@@ -15,7 +15,7 @@ I now work at ANRS \| Emerging Infectious Diseases, the French agency for resear
 
 I have mentored students at different training levels and taught biochemistry, molecular biology and virology at various university levels.
 
-I am always open to discuss science on RNA biology. Feel free to connect and reach out!
+I am always open to discuss science. Feel free to connect and reach out!
 
 
 ## Publications
