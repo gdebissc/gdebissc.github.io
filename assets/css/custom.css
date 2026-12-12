@@ -30,6 +30,22 @@ h2 {
   margin-top: 30px;
 }
 
+h3 {
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  text-align: center;
+  font-style: italic;
+  color: #7f8c8d;
+}
+
+.note {
+  font-size: 0.9em;
+  color: #7f8c8d;
+}
+
 ul {
   list-style-type: none;
   padding: 0;
