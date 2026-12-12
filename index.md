@@ -17,6 +17,10 @@ I have mentored students at different training levels and taught biochemistry, m
 
 ## Projects
 
+### Emerging infectious diseases monitoring
+
+[A weekly update on emerging infectious diseases](https://gdebissc.github.io/veille/). Events are identified from official sources (WHO and its regional offices, ECDC, Africa CDC, US CDC and other national health authorities), with signal services such as BEACON and CIDRAP used to guide the search. Each infectious agent is given a risk level from 0 to 3. The report is built with AI. Check figures against the cited sources before reusing them.
+
 ### Filovirus research landscape
 
 [An AI-assisted dashboard](https://gdebissc.github.io/Filovirus-CORC/suivi-filovirus/) of clinical trials and studies on filoviruses (Bundibugyo, Zaire and Sudan ebolaviruses; Marburg virus), built for the WHO Filovirus CORC coordinated by ANRS MIE. It shows phases, enrolment against target, study arms, investigators and funding.
