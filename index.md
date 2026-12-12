@@ -19,9 +19,9 @@ I have mentored students at different training levels and taught biochemistry, m
 
 ### Filovirus research landscape
 
-[Filovirus research landscape](https://gdebissc.github.io/Filovirus-CORC/suivi-filovirus/) is an AI-assisted dashboard of clinical trials and studies on filoviruses (Bundibugyo, Zaire and Sudan ebolaviruses; Marburg virus), built for the WHO Filovirus CORC coordinated by ANRS MIE. It shows phases, enrolment against target, study arms, investigators and funding, in French and English, with a source for every figure.
+[An AI-assisted dashboard](https://gdebissc.github.io/Filovirus-CORC/suivi-filovirus/) of clinical trials and studies on filoviruses (Bundibugyo, Zaire and Sudan ebolaviruses; Marburg virus), built for the WHO Filovirus CORC coordinated by ANRS MIE. It shows phases, enrolment against target, study arms, investigators and funding.
 
-Data are collected with AI assistance (Claude, Anthropic) and updated weekly. The project is still in development: please check figures against the cited sources before reusing them.
+Data are updated weekly. The project is still in development: please check figures against the cited sources before reusing them.
 
 ## Selected publications
 
